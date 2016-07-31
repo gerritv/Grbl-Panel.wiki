@@ -9,7 +9,17 @@ Page up and Page Down for Z axis
 \- Decreases Distance (moves down the list)  
 For Feed Rate and Distance the increase or decrease does not wrap around to prevent sudden lurches in movement.
 
-A resets all axis to 0  
+A or Insert resets all axis to 0  
 X, Y and Z reset their respective axis to 0
 
 These mappings match those of UGS
+
+Added in Release 1.1.0.0:
+Space toggles File Start/Pause  
+F and f increase/decrease FeedRate override (if using Grbl 1.0 or later)  
+Alt+f resets Feed Rate override  
+S and s increase/decrease Spindle Speed override (if using Grbl 1.0 or later)  
+Alt+s resets Spindle Speed override  
+R and r toggle Rapid override between 25% and 50% (if using Grbl 1.0 or later)  
+Alt+r resets Rapid override  
+
