@@ -10,6 +10,7 @@
 * Settings and preferences are persistent between executions
 * Makes no changes to Gcode
 * Built on .Net 4.5
+* Supports up to 5 macros
 * Live Status monitoring
 * Supports key mapping for x, y, z positioning as well as X,Y,Z work reset and altering Distance and Feed Rate
 * Support rewind of gcode on detection of M30
