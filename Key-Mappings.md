@@ -22,6 +22,6 @@ Alt+s resets Spindle Speed override
 R and r toggle Rapid override between 25% and 50% (if using Grbl 1.0 or later)  
 Alt+r resets Rapid override  
 
-Ctrl H performs Hold
-Ctrl R performs Reset
-Ctrl U performs Unlock
+Ctrl H performs Hold  
+Ctrl R performs Reset  
+Ctrl U performs Unlock  
