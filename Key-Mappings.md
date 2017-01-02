@@ -14,8 +14,6 @@ X, Y and Z reset their respective axis to 0
 
 These mappings match those of UGS
 
-Added in Release 1.1.0.0: 
-
 Space toggles Grbl Control Start/Resume  
 F and f increase/decrease FeedRate override (if using Grbl 1.0 or later)  
 Alt+f resets Feed Rate override  
@@ -24,3 +22,6 @@ Alt+s resets Spindle Speed override
 R and r toggle Rapid override between 25% and 50% (if using Grbl 1.0 or later)  
 Alt+r resets Rapid override  
 
+Ctrl H performs Hold
+Ctrl R performs Reset
+Ctrl U performs Unlock
