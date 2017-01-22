@@ -16,12 +16,12 @@ These mappings match those of UGS
 
 Space toggles Grbl Control Start/Resume  
 F and f increase/decrease FeedRate override (if using Grbl 1.0 or later)  
-Alt+f resets Feed Rate override  
+Ctrl+f resets Feed Rate override  
 S and s increase/decrease Spindle Speed override (if using Grbl 1.0 or later)  
-Alt+s resets Spindle Speed override  
+Ctrl+s resets Spindle Speed override  
 R and r toggle Rapid override between 25% and 50% (if using Grbl 1.0 or later)  
-Alt+r resets Rapid override  
+Ctrl+r resets Rapid override  
 
 Ctrl H performs Hold  
-Ctrl R performs Reset  
+Ctrl X performs Reset  
 Ctrl U performs Unlock  
