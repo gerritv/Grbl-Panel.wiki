@@ -25,3 +25,5 @@ Ctrl+r resets Rapid override
 Ctrl H performs Hold  
 Ctrl X performs Reset  
 Ctrl U performs Unlock  
+
+F2-F6 map to your defined Macros  
